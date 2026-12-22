@@ -1,27 +1,27 @@
 {
   "jbrowse": {
-    "tag": "v5.0.0-beta.18",
-    "url": "https://github.com/GMOD/jbrowse-components/releases/download/v5.0.0-beta.18/jbrowse-web-v5.0.0-beta.18.zip",
-    "sha256": "664fa7051d41710d1b53c63e82b40256112e40566f6cfb9cc8b81f50387bd019"
+    "tag": "v5.0.0-rc.2",
+    "url": "https://github.com/GMOD/jbrowse-components/releases/download/v5.0.0-rc.2/jbrowse-web-v5.0.0-rc.2.zip",
+    "sha256": "40344ff893c5c3dde085f65dda7d7827c44e3bf797c49996cb53a04342540653"
   },
   "plugins": [
     {
       "name": "SubtrackRenderer",
-      "url": "https://github.com/VEuPathDB/jbrowse-plugin-subtrack-renderer/releases/download/v1.0.0-beta.18/jbrowse-plugin-subtrack-renderer-1.0.0-beta.18.umd.production.min.js",
-      "sha256": "a8af0b7cbe26a6630f32eb09449935b4378b1794c1e665722e064e487a9e0e64",
-      "file": "jbrowse-plugin-subtrack-renderer-1.0.0-beta.18.js"
+      "url": "https://github.com/VEuPathDB/jbrowse-plugin-subtrack-renderer/releases/download/v1.0.0-rc.2/jbrowse-plugin-subtrack-renderer-1.0.0-rc.2.umd.production.min.js",
+      "sha256": "483866e34aece137ed97d5c15af12765b812042c90c72899ddc9e98b68668bb2",
+      "file": "jbrowse-plugin-subtrack-renderer-v1.0.0-rc.2.js"
     },
     {
       "name": "VEuPathDBDisplay",
-      "url": "https://github.com/VEuPathDB/jbrowse-plugin-veupathdb-display/releases/download/v0.1.3-beta.18/jbrowse-plugin-veupathdb-display-0.1.3-beta.18.umd.production.min.js",
+      "url": "https://github.com/VEuPathDB/jbrowse-plugin-veupathdb-display/releases/download/v0.1.3-rc.2/jbrowse-plugin-veupathdb-display-0.1.3-rc.2.umd.production.min.js",
       "sha256": "8939aba86374a56dfed6cd5f62d63c5d17753c6a1f54904e9604417948ad649e",
-      "file": "jbrowse-plugin-veupathdb-display-0.1.3-beta.18.js"
+      "file": "jbrowse-plugin-veupathdb-display-v0.1.3-rc.2.js"
     },
     {
       "name": "VEuPathDBSite",
-      "url": "https://github.com/VEuPathDB/jbrowse-plugin-veupathdb-site/releases/download/v0.1.1-beta.18/jbrowse-plugin-veupathdb-site-0.1.1-beta.18.umd.production.min.js",
+      "url": "https://github.com/VEuPathDB/jbrowse-plugin-veupathdb-site/releases/download/v0.1.1-rc.2/jbrowse-plugin-veupathdb-site-0.1.1-rc.2.umd.production.min.js",
       "sha256": "32a6aa9e0598a77936ed3a31b46e41308b0c0f678b40934a6d3616722dac258f",
-      "file": "jbrowse-plugin-veupathdb-site-0.1.1-beta.18.js"
+      "file": "jbrowse-plugin-veupathdb-site-v0.1.1-rc.2.js"
     }
   ]
 }

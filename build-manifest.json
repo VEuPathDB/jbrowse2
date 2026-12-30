@@ -7,9 +7,9 @@
   "plugins": [
     {
       "name": "SubtrackRenderer",
-      "url": "https://github.com/VEuPathDB/jbrowse-plugin-subtrack-renderer/releases/download/v1.0.0-rc.2/jbrowse-plugin-subtrack-renderer-1.0.0-rc.2.umd.production.min.js",
-      "sha256": "483866e34aece137ed97d5c15af12765b812042c90c72899ddc9e98b68668bb2",
-      "file": "jbrowse-plugin-subtrack-renderer-v1.0.0-rc.2.js"
+      "url": "https://github.com/VEuPathDB/jbrowse-plugin-subtrack-renderer/releases/download/v1.0.1-rc.2/jbrowse-plugin-subtrack-renderer-1.0.1-rc.2.umd.production.min.js",
+      "sha256": "655c1580ca046f2835d40c0edb1675cce69a790d04bc36dd6f2a84ae334ef576",
+      "file": "jbrowse-plugin-subtrack-renderer-v1.0.1-rc.2.js"
     },
     {
       "name": "VEuPathDBDisplay",
